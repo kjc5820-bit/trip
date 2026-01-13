@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>동해안 3박 4일 가족 여행 가이드</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        /* 기본 설정 및 색상 팔레트 */
+        :root {
+            --primary-color: #003366; 
+            --secondary-color: #f8f9fa; 
+            --accent-color: #00a8cc; 
+            --text-color: #334155;
+            --title-font: 'Noto Sans KR', sans-serif;
+            --body-font: 'Noto Sans KR', sans-serif;
+        }
+
+        * { box-sizing: border-box; }
+        body { margin: 0; padding: 0; background-color: #e2e8f0; display: grid; place-items: center; gap: 40px; padding: 40px 0; }
+
+        .slide-container {
+            width: 1280px;
+            height: 720px;
+            background-color: var(--secondary-color);
+            position: relative;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            padding: 50px 60px;
+            border-radius: 12px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+            font-family: var(--body-font);
+        }
+
+        /* Slide 1: 경포대 해변 배경 이미지 */
+        #slide1 {
+            background-image: url('http://googleusercontent.com/image_collection/image_retrieval/15013346743907718012'); 
+            background-size: cover;
+            background-position: center bottom;
+        }
+        #slide1::before {
+            content: '';
+            position: absolute;
+            top: 0; left: 0; right: 0; bottom: 0;
+            background: linear-gradient(rgba(0,0,0,0.1), rgba(0,0,0,0.4));
+            z-index: 0;
+        }
+        #slide1 .title-layout { position: relative; z-index: 1; text-align: center; color: white; }
+        #slide1 h1 { color: white; font-size: 100px; font-family: 'Playfair Display', serif; text-shadow: 3px 3px 15px rgba(0,0,0,0.6); margin-bottom: 10px; }
+        #slide1 p { color: white; font-size: 36px; font-weight: 400; text-shadow: 2px 2px 8px rgba(0,0,0,0.6); opacity: 0.95; }
+        #slide1 .title-divider { background: white !important; width: 150px; height: 6px; margin: auto; margin-top: 30px; box-shadow: 0 2px 10px rgba(0,0,0,0.3); }
+
+        h1, h2, h3 { color: var(--primary-color); margin: 0; font-family: var(--title-font); z-index: 1; }
+        p, li { color: var(--text-color); font-size: 18px; line-height: 1.5; z-index: 1; }
+
+        .slide-title { font-size: 42px; margin-bottom: 30px; border-left: 8px solid var(--accent-color); padding-left: 20px; position: relative; z-index: 1; }
+        .content-area { flex-grow: 1; display: flex; flex-direction: column; justify-content: center; z-index: 1; }
+
+        .title-layout { text-align: center; justify-content: center; align-items: center; height: 100%; display: flex; flex-direction: column; }
+        
+        .two-column { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: start; width: 100%; }
+        .image-wrapper { border-radius: 20px; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,0.1); height: 400px; }
+        .image-wrapper img { width: 100%; height: 100%; object-fit: cover; }
+
+        /* 시간표 스타일 */
+        .schedule-table { width: 100%; border-collapse: collapse; margin-top: 10px; }
+        .schedule-table tr { border-bottom: 1px solid #e2e8f0; }
+        .schedule-table td { padding: 12px 10px; font-size: 17px; }
+        .schedule-time { font-weight: 700; color: var(--accent-color); width: 120px; }
+        .schedule-activity { font-weight: 500; color: var(--primary-color); }
+
+        .bullet-list { list-style: none; padding: 0; }
+        .bullet-list li { margin-bottom: 15px; padding-left: 35px; position: relative; font-size: 17px; }
+        .bullet-list i { position: absolute; left: 0; top: 3px; color: var(--accent-color); font-size: 20px; }
+
+        .contact-box { background: #f1f5f9; padding: 20px; border-radius: 15px; margin-top: 20px; border-left: 5px solid var(--accent-color); }
+        .contact-box p { font-size: 16px; margin: 8px 0; display: flex; align-items: center; gap: 10px; }
+        .contact-box strong { min-width: 50px; color: var(--primary-color); }
+
+        table.main-table { width: 100%; border-collapse: collapse; background: white; border-radius: 12px; overflow: hidden; }
+        table.main-table th { background: var(--primary-color); color: white; padding: 15px; text-align: left; }
+        table.main-table td { padding: 12px 15px; border-bottom: 1px solid #e2e8f0; font-size: 16px; }
+    </style>
+</head>
+<body>
+
+<!-- Slide 1: Title Slide -->
+<div class="slide-container" id="slide1">
+    <div class="title-layout">
+        <h1>EAST SEA JOURNEY</h1>
+        <p>은빛 모래와 푸른 파도의 경포대, 3박 4일 가족 여행</p>
+        <div class="title-divider"></div>
+    </div>
+</div>
+
+<!-- Slide 2: Day 1 Detailed Schedule (Sokcho) -->
+<div class="slide-container">
+    <h2 class="slide-title">DAY 1: 설악의 웅장함과 속초의 맛</h2>
+    <div class="content-area">
+        <div class="two-column">
+            <div>
+                <table class="schedule-table">
+                    <tr><td class="schedule-time">09:00 - 12:00</td><td class="schedule-activity">서울 출발 및 속초 이동</td></tr>
+                    <tr><td class="schedule-time">12:00 - 13:30</td><td class="schedule-activity">점심 식사 (봉포머구리집 물회)</td></tr>
+                    <tr><td class="schedule-time">14:00 - 16:30</td><td class="schedule-activity">설악산 국립공원 (케이블카)</td></tr>
+                    <tr><td class="schedule-time">17:00 - 18:30</td><td class="schedule-activity">속초 관광수산시장 탐방</td></tr>
+                    <tr><td class="schedule-time">19:00 - 20:30</td><td class="schedule-activity">호텔 체크인 및 자유 석식</td></tr>
+                </table>
+                <div class="contact-box">
+                    <p><i class="fa-solid fa-hotel"></i><strong>숙소:</strong> 롯데리조트 속초 <span style="color:var(--accent-color)">033-634-1000</span></p>
+                    <p><i class="fa-solid fa-utensils"></i><strong>맛집:</strong> 봉포머구리집 <span style="color:var(--accent-color)">033-631-2021</span></p>
+                </div>
+            </div>
+            <div class="image-wrapper">
+                <img src="http://googleusercontent.com/image_collection/image_retrieval/828913195257206992" alt="설악산 풍경">
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Slide 3: Day 2 Detailed Schedule (Gangneung) -->
+<div class="slide-container">
+    <h2 class="slide-title">DAY 2: 커피 향 가득한 강릉의 하루</h2>
+    <div class="content-area">
+        <div class="two-column">
+            <div>
+                <table class="schedule-table">
+                    <tr><td class="schedule-time">11:00 - 12:30</td><td class="schedule-activity">경포대 및 경포호수 산책</td></tr>
+                    <tr><td class="schedule-time">13:00 - 14:30</td><td class="schedule-activity">점심 식사 (초당할머니순두부)</td></tr>
+                    <tr><td class="schedule-time">15:00 - 17:00</td><td class="schedule-activity">안목해변 커피거리 휴식</td></tr>
+                    <tr><td class="schedule-time">17:30 - 19:30</td><td class="schedule-activity">씨마크 호텔 체크인 및 수영</td></tr>
+                </table>
+                <div class="contact-box">
+                    <p><i class="fa-solid fa-hotel"></i><strong>숙소:</strong> 씨마크 호텔 <span style="color:var(--accent-color)">033-650-7000</span></p>
+                    <p><i class="fa-solid fa-utensils"></i><strong>맛집:</strong> 초당할머니순두부 <span style="color:var(--accent-color)">033-652-2058</span></p>
+                </div>
+            </div>
+            <div class="image-wrapper">
+                <img src="http://googleusercontent.com/image_collection/image_retrieval/5833659895748149591" alt="강릉 커피거리">
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Slide 4: Day 3 Detailed Schedule (Donghae/Samcheok) -->
+<div class="slide-container">
+    <h2 class="slide-title">DAY 3: 동해의 비경과 삼척의 낭만</h2>
+    <div class="content-area">
+        <div class="two-column">
+            <div>
+                <table class="schedule-table">
+                    <tr><td class="schedule-time">10:00 - 11:30</td><td class="schedule-activity">동해 추암 촛대바위 감상</td></tr>
+                    <tr><td class="schedule-time">12:00 - 13:30</td><td class="schedule-activity">점심 식사 (동해 천곡 맛집 등)</td></tr>
+                    <tr><td class="schedule-time">14:30 - 16:30</td><td class="schedule-activity">삼척 쏠비치 체크인 및 물놀이</td></tr>
+                    <tr><td class="schedule-time">19:00 - 20:30</td><td class="schedule-activity">저녁 식사 (삼척해물탕)</td></tr>
+                </table>
+                <div class="contact-box">
+                    <p><i class="fa-solid fa-hotel"></i><strong>숙소:</strong> 쏠비치 삼척 <span style="color:var(--accent-color)">1588-4888</span></p>
+                    <p><i class="fa-solid fa-utensils"></i><strong>맛집:</strong> 삼척해물탕 <span style="color:var(--accent-color)">033-574-3232</span></p>
+                </div>
+            </div>
+            <div class="image-wrapper">
+                <img src="http://googleusercontent.com/image_collection/image_retrieval/7720167637238828342" alt="삼척 쏠비치 야경">
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Slide 5: Day 4 Detailed Schedule (Samcheok/Return) -->
+<div class="slide-container">
+    <h2 class="slide-title">DAY 4: 삼척의 공중 산책과 귀가</h2>
+    <div class="content-area">
+        <div class="two-column">
+            <div>
+                <table class="schedule-table">
+                    <tr><td class="schedule-time">09:30 - 11:00</td><td class="schedule-activity">리조트 산토리니 광장 산책</td></tr>
+                    <tr><td class="schedule-time">11:30 - 13:00</td><td class="schedule-activity">삼척 해상 케이블카 탑승</td></tr>
+                    <tr><td class="schedule-time">13:30 - 14:30</td><td class="schedule-activity">점심 식사 (만남의식당 곰치국)</td></tr>
+                    <tr><td class="schedule-time">15:30 - 16:30</td><td class="schedule-activity">렌트카 반납 및 복귀</td></tr>
+                </table>
+                <div class="contact-box">
+                    <p><i class="fa-solid fa-utensils"></i><strong>맛집:</strong> 삼척 만남의식당 <span style="color:var(--accent-color)">033-574-1645</span></p>
+                    <p><i class="fa-solid fa-car"></i><strong>교통:</strong> 롯데렌터카 강릉 <span style="color:var(--accent-color)">033-644-8000</span></p>
+                </div>
+            </div>
+            <div class="image-wrapper">
+                <img src="http://googleusercontent.com/image_collection/image_retrieval/15067988429795871723" alt="해상 케이블카">
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Slide 6: Transport & Rental Car -->
+<div class="slide-container">
+    <h2 class="slide-title">렌트카 서비스 가이드</h2>
+    <div class="content-area">
+        <div class="two-column">
+            <div class="bullet-list">
+                <li><i class="fa-solid fa-car"></i><strong>롯데렌터카 강릉지점</strong><br>전화: <span style="color:var(--accent-color); font-weight:bold;">033-644-8000</span><br>강릉역 도보 5분, 편리한 픽업/반납</li>
+                <li><i class="fa-solid fa-key"></i><strong>SK렌터카 양양지점</strong><br>전화: <span style="color:var(--accent-color); font-weight:bold;">1599-9111</span><br>양양 공항 및 속초 인근 이용 시 추천</li>
+                <li><i class="fa-solid fa-info-circle"></i><strong>가족 여행 팁</strong><br>카시트 등 편의장비는 사전 예약 필수입니다.</li>
+            </div>
+            <div class="image-wrapper" style="background: #fff; display: flex; align-items: center; justify-content: center;">
+                <img src="http://googleusercontent.com/image_collection/image_retrieval/15640377794544491267" alt="SUV 렌트카" style="object-fit: contain;">
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Slide 7: All Contact Info Summary -->
+<div class="slide-container">
+    <h2 class="slide-title">여행 예약 리스트 (호텔 & 맛집 요약)</h2>
+    <div class="content-area">
+        <table class="main-table">
+            <thead>
+                <tr><th>장소 구분</th><th>상호명 (지역)</th><th>주소</th><th>연락처</th></tr>
+            </thead>
+            <tbody>
+                <tr><td>호텔</td><td>롯데리조트 속초</td><td>강원 속초시 대포항길 186</td><td>033-634-1000</td></tr>
+                <tr><td>호텔</td><td>씨마크 호텔 (강릉)</td><td>강원 강릉시 해안로 406번길 2</td><td>033-650-7000</td></tr>
+                <tr><td>호텔</td><td>쏠비치 삼척</td><td>강원 삼척시 수로부인길 453</td><td>1588-4888</td></tr>
+                <tr><td>맛집</td><td>봉포머구리집 (속초)</td><td>강원 속초시 영랑해안길 223</td><td>033-631-2021</td></tr>
+                <tr><td>맛집</td><td>초당할머니순두부 (강릉)</td><td>강원 강릉시 초당순두부길 77</td><td>033-652-2058</td></tr>
+                <tr><td>맛집</td><td>삼척해물탕 (삼척)</td><td>강원 삼척시 사대길 8</td><td>033-574-3232</td></tr>
+                <tr><td>맛집</td><td>만남의식당 (삼척)</td><td>강원 삼척시 새천년도로 608</td><td>033-574-1645</td></tr>
+            </tbody>
+        </table>
+    </div>
+</div>
+
+<!-- Slide 8: Highlights Grid -->
+<div class="slide-container">
+    <h2 class="slide-title">포토 스팟 하이라이트</h2>
+    <div class="content-area">
+        <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px;">
+            <div style="border-radius: 15px; overflow: hidden; height: 350px; position: relative;">
+                <img src="http://googleusercontent.com/image_collection/image_retrieval/15067988429795871723" style="width: 100%; height: 100%; object-fit: cover;">
+                <span style="position: absolute; bottom: 0; width: 100%; background: rgba(0,0,0,0.6); color: white; padding: 10px; text-align: center;">추암 촛대바위</span>
+            </div>
+            <div style="border-radius: 15px; overflow: hidden; height: 350px; position: relative;">
+                <img src="http://googleusercontent.com/image_collection/image_retrieval/1495416122324538961" style="width: 100%; height: 100%; object-fit: cover;">
+                <span style="position: absolute; bottom: 0; width: 100%; background: rgba(0,0,0,0.6); color: white; padding: 10px; text-align: center;">강릉 안목 커피거리</span>
+            </div>
+            <div style="border-radius: 15px; overflow: hidden; height: 350px; position: relative;">
+                <img src="http://googleusercontent.com/image_collection/image_retrieval/14137213632129736817" style="width: 100%; height: 100%; object-fit: cover;">
+                <span style="position: absolute; bottom: 0; width: 100%; background: rgba(0,0,0,0.6); color: white; padding: 10px; text-align: center;">동해안 미식 투어</span>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Slide 9: Travel Tips -->
+<div class="slide-container">
+    <h2 class="slide-title">가족 여행 성공 가이드</h2>
+    <div class="content-area">
+        <div class="bullet-list">
+            <li><i class="fa-solid fa-circle-check"></i><strong>전화 확인 필수</strong>: 맛집의 경우 재료 소진으로 일찍 마감될 수 있으니 방문 전 꼭 확인하세요.</li>
+            <li><i class="fa-solid fa-circle-check"></i><strong>모바일 대기열</strong>: 속초 봉포머구리집 등 대형 식당은 모바일 앱 대기 시스템이 잘 되어 있습니다.</li>
+            <li><i class="fa-solid fa-circle-check"></i><strong>렌트카 보험</strong>: 가족 여행인 만큼 면책 보험(완전자차) 가입을 강력히 권장합니다.</li>
+        </div>
+    </div>
+</div>
+
+<!-- Slide 10: Closing -->
+<div class="slide-container" id="slide10">
+    <div class="title-layout">
+        <div style="background: white; padding: 50px; border-radius: 30px; box-shadow: 0 15px 40px rgba(0,0,0,0.1); text-align: center;">
+            <h1 style="font-size: 45px; margin-bottom: 20px;">가족과 함께하는<br>행복한 동해 여행!</h1>
+            <p style="font-size: 22px; color: var(--accent-color);">멋진 풍경과 맛있는 음식으로 가득한 3박 4일 되세요.</p>
+            <div style="margin-top: 40px; font-size: 20px; color: #64748b;">
+                <i class="fa-solid fa-heart" style="color: #ef4444;"></i> Bon Voyage!
+            </div>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
